@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    height: 10vh;
+    width: 100vw;
+    background-color: rgb(165, 86, 86);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2vw;
+}
+main{
+    height: 85vh;
+    width: 100vw;
+    position: relative;
+    overflow: auto;
+    background-image: url("documents/graph-paper-square-old-green-grid-background-42189183.webp");
+    background-size: contain;
+    background-position: center;
+}
+#walker{
+    height: 2vh;
+    width: 2vh;
+    border-radius: 50%;
+    background-color: red;
+    position: absolute;
+    top: calc(50% - (2vh/2));
+    left: calc(50% - (2vh/2));
+    transition: left 1s linear, top 1s linear;
+}
+footer{
+    height: 5vh;
+    width: 100vw;
+    background-color: rgb(165, 86, 86);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8vw;
+}
